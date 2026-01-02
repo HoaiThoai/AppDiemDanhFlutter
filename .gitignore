@@ -1,0 +1,17 @@
+# --- PHẦN CHO VISUAL STUDIO (BACKEND) ---
+.vs
+bin
+obj
+.user
+.suo
+TestResults
+
+# --- PHẦN CHO FLUTTER (ANDROID APP) ---
+.dart_tool
+.idea
+build
+android.gradle
+ios.symlinks
+iosPods
+.iml
+local.properties

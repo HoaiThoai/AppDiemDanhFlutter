@@ -1,0 +1,6 @@
+@nguyen_hoai_thoai_HostAddress = http://localhost:5091
+
+GET {{nguyen_hoai_thoai_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
